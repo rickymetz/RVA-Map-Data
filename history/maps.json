@@ -1,0 +1,62 @@
+{
+  "about": "Historic maps of Richmond that are public domain, and where to see them. The scans stay with the libraries that hold them; this repo keeps what contributors make from them: each sheet's outline on the ground (sheets/), the control points that place it (control_points/), and features redrawn from it (vectors/). See README.md.",
+  "maps": [
+    {
+      "id": "beers-1876",
+      "title": "Illustrated Atlas of the City of Richmond, Va.",
+      "year": 1876,
+      "publisher": "F. W. Beers",
+      "scale": "1 inch = 200 feet",
+      "sheets": 21,
+      "holder": "VCU Libraries, Scholars Compass (digitized 2022)",
+      "url": "https://scholarscompass.vcu.edu/beers",
+      "plates": "https://scholarscompass.vcu.edu/beers_images",
+      "also": "Library of Congress, catalogued 1877, with contours: https://www.loc.gov/item/2005630891/",
+      "rights": "Public domain in the United States; VCU Libraries asks to be acknowledged as the source.",
+      "status": "not yet georeferenced"
+    },
+    {
+      "id": "baist-1889",
+      "title": "Atlas of the City of Richmond, Virginia",
+      "year": 1889,
+      "publisher": "G. Wm. Baist",
+      "holder": "VCU Libraries, Scholars Compass (digitized 2014; original in Cabell Library Special Collections)",
+      "url": "https://scholarscompass.vcu.edu/baist",
+      "plates": "https://scholarscompass.vcu.edu/baist_images",
+      "rights": "Public domain in the United States; VCU Libraries asks to be acknowledged as the source.",
+      "status": "not yet georeferenced"
+    },
+    {
+      "id": "sanborn-1905",
+      "title": "Insurance Maps of Richmond, Virginia",
+      "year": 1905,
+      "publisher": "Sanborn Map Company",
+      "sheets": 130,
+      "holder": "Library of Congress, Sanborn Maps collection",
+      "url": "https://www.loc.gov/resource/g3884rm.09064003/",
+      "item": "https://www.loc.gov/item/sanborn09064_003/",
+      "rights": "Public domain: the Library of Congress says the collection is free to use and reuse.",
+      "status": "not yet georeferenced"
+    },
+    {
+      "id": "sanborn-other-years",
+      "title": "Insurance Maps of Richmond, Virginia (other years)",
+      "years": [1886, 1895, 1908, 1919, 1925, 1950, 1952],
+      "publisher": "Sanborn Map Company",
+      "holder": "Library of Congress, Sanborn Maps collection",
+      "url": "https://www.loc.gov/collections/sanborn-maps/?q=richmond+virginia",
+      "bulk": "https://data.labs.loc.gov/sanborn/",
+      "rights": "Public domain: the Library of Congress says the collection is free to use and reuse.",
+      "status": "not yet indexed: each year's sheet list and item link are wanted here, one entry a year",
+      "note": "The years are as a local history blog tracked the Library's additions; check each against loc.gov."
+    },
+    {
+      "id": "holc-1937",
+      "title": "Home Owners' Loan Corporation residential security map of Richmond",
+      "year": 1937,
+      "holder": "National Archives (the HOLC's records); scans widely mirrored",
+      "rights": "The 1937 map is a federal record, public domain. Mapping Inequality's polygons and georectified rasters are licensed for non-commercial use only, so they can't come into this repo: the grades are to be redrawn here from the scan itself.",
+      "status": "not yet redrawn"
+    }
+  ]
+}

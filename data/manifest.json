@@ -551,6 +551,1066 @@
      "filled": 6
     }
    }
+  },
+  "addresses": {
+   "file": "data/addresses.geojson",
+   "features": 29037,
+   "about": "Address points (VGIN, CC0): every address, with its unit where it has one.",
+   "fields": {
+    "number": {
+     "about": "",
+     "filled": 29037
+    },
+    "street_name": {
+     "about": "",
+     "filled": 29037
+    },
+    "street_type": {
+     "about": "",
+     "filled": 29018
+    },
+    "street": {
+     "about": "",
+     "filled": 29037
+    },
+    "address": {
+     "about": "the address it's in front of",
+     "filled": 29037
+    },
+    "municipality": {
+     "about": "",
+     "filled": 29037
+    },
+    "updated": {
+     "about": "",
+     "filled": 29037
+    },
+    "post_office": {
+     "about": "",
+     "filled": 29037
+    },
+    "zip": {
+     "about": "",
+     "filled": 29037
+    },
+    "street_prefix": {
+     "about": "",
+     "filled": 13958
+    },
+    "number_suffix": {
+     "about": "",
+     "filled": 551
+    },
+    "place": {
+     "about": "",
+     "filled": 145
+    },
+    "unit": {
+     "about": "",
+     "filled": 2302
+    }
+   }
+  },
+  "bike_facilities": {
+   "file": "data/bike_facilities.geojson",
+   "features": 84,
+   "about": "Built bike lanes, buffered and protected lanes, and paths (City of Richmond).",
+   "fields": {
+    "type": {
+     "about": "Streetlight, Pedestrian, Alley, Floodlight...",
+     "filled": 84
+    },
+    "subtype": {
+     "about": "",
+     "filled": 84
+    },
+    "route": {
+     "about": "",
+     "filled": 82
+    },
+    "status": {
+     "about": "status (Existing, New, Active...)",
+     "filled": 84
+    }
+   }
+  },
+  "bike_racks": {
+   "file": "data/bike_racks.geojson",
+   "features": 99,
+   "about": "Public bike racks (City of Richmond).",
+   "fields": {
+    "id": {
+     "about": "",
+     "filled": 99
+    },
+    "address": {
+     "about": "the address it's in front of",
+     "filled": 99
+    },
+    "description": {
+     "about": "",
+     "filled": 79
+    },
+    "rack_type": {
+     "about": "",
+     "filled": 99
+    },
+    "quantity": {
+     "about": "",
+     "filled": 99
+    },
+    "installed_year": {
+     "about": "",
+     "filled": 99
+    },
+    "capacity": {
+     "about": "",
+     "filled": 99
+    }
+   }
+  },
+  "building_footprints": {
+   "file": "data/building_footprints.geojson",
+   "features": 41403,
+   "about": "Building footprints as the City draws them (VGIN's statewide layer, CC0), each with its height and lowest roof edge measured from the 2025 lidar.",
+   "fields": {
+    "footprint_id": {
+     "about": "",
+     "filled": 41403
+    },
+    "municipality": {
+     "about": "",
+     "filled": 41403
+    },
+    "updated": {
+     "about": "",
+     "filled": 41403
+    },
+    "height_m": {
+     "about": "height above the ground, meters, measured from the 2025 lidar (leaf-off)",
+     "filled": 34347
+    },
+    "roof_min_m": {
+     "about": "the roof's lowest edge above the ground (10th percentile of its returns), meters",
+     "filled": 34347
+    },
+    "height_source": {
+     "about": "where the height comes from",
+     "filled": 34347
+    },
+    "lidar_points": {
+     "about": "lidar returns in its crown that the height is from",
+     "filled": 34347
+    }
+   }
+  },
+  "census_block_groups": {
+   "file": "data/census_block_groups.geojson",
+   "features": 91,
+   "about": "2020 census block groups.",
+   "fields": {
+    "id": {
+     "about": "",
+     "filled": 91
+    },
+    "geoid": {
+     "about": "",
+     "filled": 91
+    }
+   }
+  },
+  "census_blocks": {
+   "file": "data/census_blocks.geojson",
+   "features": 1822,
+   "about": "2020 census blocks with their redistricting counts: population by race and Hispanic origin, housing units, occupied and vacant.",
+   "fields": {
+    "geoid": {
+     "about": "",
+     "filled": 1822
+    },
+    "tract": {
+     "about": "",
+     "filled": 1822
+    },
+    "block": {
+     "about": "",
+     "filled": 1822
+    },
+    "council_district": {
+     "about": "council district",
+     "filled": 1822
+    },
+    "population": {
+     "about": "",
+     "filled": 1822
+    },
+    "white": {
+     "about": "",
+     "filled": 1822
+    },
+    "black": {
+     "about": "",
+     "filled": 1822
+    },
+    "american_indian": {
+     "about": "",
+     "filled": 1822
+    },
+    "asian": {
+     "about": "",
+     "filled": 1822
+    },
+    "pacific_islander": {
+     "about": "",
+     "filled": 1822
+    },
+    "other_race": {
+     "about": "",
+     "filled": 1822
+    },
+    "two_or_more": {
+     "about": "",
+     "filled": 1822
+    },
+    "hispanic": {
+     "about": "",
+     "filled": 1822
+    },
+    "not_hispanic": {
+     "about": "",
+     "filled": 1822
+    },
+    "housing_units": {
+     "about": "",
+     "filled": 1822
+    },
+    "occupied": {
+     "about": "",
+     "filled": 1822
+    },
+    "vacant": {
+     "about": "",
+     "filled": 1822
+    },
+    "group_quarters": {
+     "about": "",
+     "filled": 1822
+    }
+   }
+  },
+  "census_tracts": {
+   "file": "data/census_tracts.geojson",
+   "features": 43,
+   "about": "2020 census tracts (outlines as the City serves them). fetch/acs.mjs joins the American Community Survey onto them.",
+   "fields": {
+    "id": {
+     "about": "",
+     "filled": 43
+    },
+    "name": {
+     "about": "",
+     "filled": 43
+    },
+    "geoid": {
+     "about": "",
+     "filled": 43
+    }
+   }
+  },
+  "civic_places": {
+   "file": "data/civic_places.geojson",
+   "features": 46,
+   "about": "Schools, libraries, police and fire stations, hospitals and community centers (City of Richmond).",
+   "fields": {
+    "kind": {
+     "about": "",
+     "filled": 46
+    },
+    "name": {
+     "about": "",
+     "filled": 46
+    },
+    "short_name": {
+     "about": "",
+     "filled": 16
+    },
+    "type": {
+     "about": "Streetlight, Pedestrian, Alley, Floodlight...",
+     "filled": 16
+    },
+    "address": {
+     "about": "the address it's in front of",
+     "filled": 35
+    },
+    "number": {
+     "about": "",
+     "filled": 12
+    },
+    "owner": {
+     "about": "owner",
+     "filled": 6
+    }
+   }
+  },
+  "contours": {
+   "file": "data/contours.geojson",
+   "features": 409,
+   "about": "Contour lines every meter, made here from the ground returns of the 2025 lidar (NAVD88 meters); every fifth is marked index.",
+   "fields": {
+    "elevation_m": {
+     "about": "the contour's height, NAVD88 meters",
+     "filled": 409
+    },
+    "index": {
+     "about": "every fifth meter",
+     "filled": 409
+    }
+   }
+  },
+  "curb_ramps": {
+   "file": "data/curb_ramps.geojson",
+   "features": 5829,
+   "about": "Curb ramps, with their detectable warning's type and color (City of Richmond).",
+   "fields": {
+    "asset_id": {
+     "about": "the City's asset ID",
+     "filled": 5829
+    },
+    "warning_type": {
+     "about": "",
+     "filled": 5393
+    },
+    "warning_color": {
+     "about": "",
+     "filled": 4641
+    },
+    "status": {
+     "about": "status (Existing, New, Active...)",
+     "filled": 5828
+    },
+    "location": {
+     "about": "",
+     "filled": 5515
+    }
+   }
+  },
+  "flood_zones": {
+   "file": "data/flood_zones.geojson",
+   "features": 187,
+   "about": "FEMA flood hazard areas, from the maps effective July 2025, as the City serves them.",
+   "fields": {
+    "dfirm_id": {
+     "about": "",
+     "filled": 187
+    },
+    "area_id": {
+     "about": "",
+     "filled": 187
+    },
+    "study_type": {
+     "about": "",
+     "filled": 187
+    },
+    "zone": {
+     "about": "",
+     "filled": 187
+    },
+    "zone_subtype": {
+     "about": "",
+     "filled": 111
+    },
+    "special_flood_hazard": {
+     "about": "",
+     "filled": 187
+    },
+    "base_flood_elevation": {
+     "about": "",
+     "filled": 187
+    },
+    "depth": {
+     "about": "",
+     "filled": 187
+    },
+    "velocity": {
+     "about": "",
+     "filled": 187
+    },
+    "source": {
+     "about": "",
+     "filled": 187
+    },
+    "vertical_datum": {
+     "about": "",
+     "filled": 3
+    },
+    "length_unit": {
+     "about": "",
+     "filled": 3
+    }
+   }
+  },
+  "historic_districts_city": {
+   "file": "data/historic_districts_city.geojson",
+   "features": 41,
+   "about": "City Old and Historic Districts (City of Richmond).",
+   "fields": {
+    "name": {
+     "about": "",
+     "filled": 41
+    },
+    "ordinance": {
+     "about": "",
+     "filled": 41
+    }
+   }
+  },
+  "historic_sites_city": {
+   "file": "data/historic_sites_city.geojson",
+   "features": 26,
+   "about": "City Old and Historic sites (City of Richmond).",
+   "fields": {
+    "name": {
+     "about": "",
+     "filled": 26
+    },
+    "name_2": {
+     "about": "",
+     "filled": 26
+    },
+    "address": {
+     "about": "the address it's in front of",
+     "filled": 26
+    },
+    "ordinance": {
+     "about": "",
+     "filled": 26
+    },
+    "adopted": {
+     "about": "",
+     "filled": 26
+    }
+   }
+  },
+  "national_register_districts": {
+   "file": "data/national_register_districts.geojson",
+   "features": 96,
+   "about": "National Register historic districts, as the City maps them.",
+   "fields": {
+    "id": {
+     "about": "",
+     "filled": 89
+    },
+    "name": {
+     "about": "",
+     "filled": 96
+    }
+   }
+  },
+  "parcels": {
+   "file": "data/parcels.geojson",
+   "features": 24701,
+   "about": "Tax parcel outlines (VGIN, CC0; no owners), with the year built from the City's Year_of_Construction and the tree canopy from the Richmond Tree Plan (existing and possible canopy, and its change 2014-2025).",
+   "fields": {
+    "parcel_id": {
+     "about": "",
+     "filled": 24701
+    },
+    "map_id": {
+     "about": "",
+     "filled": 24701
+    },
+    "vgin_id": {
+     "about": "",
+     "filled": 24701
+    },
+    "locality": {
+     "about": "",
+     "filled": 24701
+    },
+    "updated": {
+     "about": "",
+     "filled": 24701
+    },
+    "year_built": {
+     "about": "year the main building was built (City of Richmond)",
+     "filled": 20656
+    },
+    "canopy_pct": {
+     "about": "tree canopy over the parcel, percent",
+     "filled": 24456
+    },
+    "possible_canopy_pct": {
+     "about": "more canopy the parcel has room for (grass and bare ground), percent",
+     "filled": 24456
+    },
+    "canopy_change_pct": {
+     "about": "change in its canopy 2014-2025, percent of what it had",
+     "filled": 24456
+    },
+    "canopy_change_pts": {
+     "about": "change in its canopy 2014-2025, percentage points",
+     "filled": 24454
+    }
+   }
+  },
+  "parking_lots_city": {
+   "file": "data/parking_lots_city.geojson",
+   "features": 20,
+   "about": "City-owned parking lots and decks, with spaces and rates (City of Richmond).",
+   "fields": {
+    "asset_id": {
+     "about": "the City's asset ID",
+     "filled": 17
+    },
+    "type": {
+     "about": "Streetlight, Pedestrian, Alley, Floodlight...",
+     "filled": 19
+    },
+    "location": {
+     "about": "",
+     "filled": 19
+    },
+    "name": {
+     "about": "",
+     "filled": 20
+    },
+    "spaces": {
+     "about": "",
+     "filled": 18
+    },
+    "year_built": {
+     "about": "year the main building was built (City of Richmond)",
+     "filled": 11
+    },
+    "lot_number": {
+     "about": "",
+     "filled": 19
+    },
+    "authority": {
+     "about": "",
+     "filled": 19
+    },
+    "monthly": {
+     "about": "",
+     "filled": 18
+    },
+    "daily": {
+     "about": "",
+     "filled": 14
+    },
+    "hourly": {
+     "about": "",
+     "filled": 11
+    },
+    "attended": {
+     "about": "",
+     "filled": 18
+    },
+    "special_events": {
+     "about": "",
+     "filled": 15
+    },
+    "early_bird": {
+     "about": "",
+     "filled": 16
+    },
+    "lot_no": {
+     "about": "",
+     "filled": 19
+    }
+   }
+  },
+  "parking_paystations": {
+   "file": "data/parking_paystations.geojson",
+   "features": 249,
+   "about": "Parking pay stations (City of Richmond).",
+   "fields": {
+    "asset_id": {
+     "about": "the City's asset ID",
+     "filled": 249
+    },
+    "status": {
+     "about": "status (Existing, New, Active...)",
+     "filled": 249
+    },
+    "condition": {
+     "about": "Excellent, Good, Fair, Poor, Dead, NewPlant",
+     "filled": 225
+    },
+    "location": {
+     "about": "",
+     "filled": 248
+    },
+    "paystation_id": {
+     "about": "",
+     "filled": 245
+    },
+    "condition_date": {
+     "about": "",
+     "filled": 1
+    },
+    "install_date": {
+     "about": "",
+     "filled": 1
+    }
+   }
+  },
+  "parking_rules": {
+   "file": "data/parking_rules.geojson",
+   "features": 3074,
+   "about": "On-street parking rules by block face: the restriction, its hours, residential permit district, pay-by-phone zone (City of Richmond).",
+   "fields": {
+    "street": {
+     "about": "",
+     "filled": 2808
+    },
+    "type": {
+     "about": "Streetlight, Pedestrian, Alley, Floodlight...",
+     "filled": 2572
+    },
+    "restriction": {
+     "about": "",
+     "filled": 3069
+    },
+    "hours": {
+     "about": "",
+     "filled": 861
+    },
+    "pay_by_phone": {
+     "about": "",
+     "filled": 332
+    },
+    "residential_district": {
+     "about": "",
+     "filled": 259
+    },
+    "paystation_id": {
+     "about": "",
+     "filled": 146
+    },
+    "pay_zone": {
+     "about": "",
+     "filled": 258
+    }
+   }
+  },
+  "parks": {
+   "file": "data/parks.geojson",
+   "features": 83,
+   "about": "Parks (City of Richmond).",
+   "fields": {
+    "name": {
+     "about": "",
+     "filled": 83
+    },
+    "type": {
+     "about": "Streetlight, Pedestrian, Alley, Floodlight...",
+     "filled": 83
+    },
+    "owner": {
+     "about": "owner",
+     "filled": 83
+    },
+    "maintainer": {
+     "about": "",
+     "filled": 83
+    }
+   }
+  },
+  "road_centerlines": {
+   "file": "data/road_centerlines.geojson",
+   "features": 7546,
+   "about": "Road centerlines (VGIN's VBMP RCL, CC0): names, address ranges, posted speed, one-way, lanes, pavement width and VDOT's traffic counts (AADT) where it has them.",
+   "fields": {
+    "local_id": {
+     "about": "",
+     "filled": 4788
+    },
+    "vdot_id": {
+     "about": "",
+     "filled": 5848
+    },
+    "from_left": {
+     "about": "",
+     "filled": 7546
+    },
+    "to_left": {
+     "about": "",
+     "filled": 7546
+    },
+    "from_right": {
+     "about": "",
+     "filled": 7546
+    },
+    "to_right": {
+     "about": "",
+     "filled": 7546
+    },
+    "prefix_dir": {
+     "about": "",
+     "filled": 2652
+    },
+    "street_name": {
+     "about": "",
+     "filled": 7544
+    },
+    "suffix": {
+     "about": "",
+     "filled": 7320
+    },
+    "name": {
+     "about": "",
+     "filled": 7544
+    },
+    "mtfcc": {
+     "about": "",
+     "filled": 7546
+    },
+    "segment_type": {
+     "about": "",
+     "filled": 7546
+    },
+    "speed_mph": {
+     "about": "posted speed",
+     "filled": 7546
+    },
+    "dual_carriageway": {
+     "about": "",
+     "filled": 7546
+    },
+    "one_way": {
+     "about": "",
+     "filled": 7546
+    },
+    "reversible": {
+     "about": "",
+     "filled": 7546
+    },
+    "zip_left": {
+     "about": "",
+     "filled": 7546
+    },
+    "zip_right": {
+     "about": "",
+     "filled": 7546
+    },
+    "post_office_left": {
+     "about": "",
+     "filled": 7546
+    },
+    "post_office_right": {
+     "about": "",
+     "filled": 7546
+    },
+    "vdot_route_name": {
+     "about": "",
+     "filled": 5693
+    },
+    "vdot_route_number": {
+     "about": "",
+     "filled": 5693
+    },
+    "vdot_route_type": {
+     "about": "",
+     "filled": 5691
+    },
+    "vdot_route_category": {
+     "about": "",
+     "filled": 5693
+    },
+    "functional_class": {
+     "about": "",
+     "filled": 5647
+    },
+    "lanes": {
+     "about": "",
+     "filled": 5517
+    },
+    "pavement_width_ft": {
+     "about": "",
+     "filled": 5517
+    },
+    "shoulder_width_ft": {
+     "about": "",
+     "filled": 5517
+    },
+    "aadt": {
+     "about": "VDOT's annual average daily traffic",
+     "filled": 5653
+    },
+    "vdot_pavement_type": {
+     "about": "",
+     "filled": 2136
+    },
+    "suffix_dir": {
+     "about": "",
+     "filled": 54
+    },
+    "vdot_speed_mph": {
+     "about": "",
+     "filled": 78
+    }
+   }
+  },
+  "sidewalk_areas": {
+   "file": "data/sidewalk_areas.geojson",
+   "features": 4956,
+   "about": "Sidewalk surfaces as polygons, with material, condition and install date (City of Richmond).",
+   "fields": {
+    "asset_id": {
+     "about": "the City's asset ID",
+     "filled": 4956
+    },
+    "material": {
+     "about": "",
+     "filled": 3961
+    },
+    "status": {
+     "about": "status (Existing, New, Active...)",
+     "filled": 4955
+    },
+    "location": {
+     "about": "",
+     "filled": 4956
+    },
+    "block": {
+     "about": "",
+     "filled": 4921
+    },
+    "street": {
+     "about": "",
+     "filled": 4956
+    },
+    "side_of_street": {
+     "about": "",
+     "filled": 4955
+    },
+    "condition": {
+     "about": "Excellent, Good, Fair, Poor, Dead, NewPlant",
+     "filled": 2
+    },
+    "condition_date": {
+     "about": "",
+     "filled": 2
+    },
+    "install_date": {
+     "about": "",
+     "filled": 2
+    }
+   }
+  },
+  "sidewalks": {
+   "file": "data/sidewalks.geojson",
+   "features": 5991,
+   "about": "Sidewalk centerlines with material (concrete, brick pavers, asphalt...) and width band (City of Richmond).",
+   "fields": {
+    "material": {
+     "about": "",
+     "filled": 5991
+    },
+    "width_ft": {
+     "about": "",
+     "filled": 5991
+    },
+    "asset_id": {
+     "about": "the City's asset ID",
+     "filled": 5991
+    },
+    "street": {
+     "about": "",
+     "filled": 5991
+    },
+    "length_ft": {
+     "about": "",
+     "filled": 5991
+    }
+   }
+  },
+  "signalized_intersections": {
+   "file": "data/signalized_intersections.geojson",
+   "features": 301,
+   "about": "Signalized intersections, each a multipoint of its signal poles, with mounting, status and install date (City of Richmond).",
+   "fields": {
+    "asset_id": {
+     "about": "the City's asset ID",
+     "filled": 300
+    },
+    "type": {
+     "about": "Streetlight, Pedestrian, Alley, Floodlight...",
+     "filled": 301
+    },
+    "mounting": {
+     "about": "",
+     "filled": 296
+    },
+    "status": {
+     "about": "status (Existing, New, Active...)",
+     "filled": 301
+    },
+    "condition": {
+     "about": "Excellent, Good, Fair, Poor, Dead, NewPlant",
+     "filled": 301
+    },
+    "condition_date": {
+     "about": "",
+     "filled": 35
+    },
+    "installed": {
+     "about": "date installed",
+     "filled": 289
+    },
+    "location": {
+     "about": "",
+     "filled": 301
+    },
+    "signal_heads_downstream": {
+     "about": "",
+     "filled": 39
+    },
+    "incandescent": {
+     "about": "",
+     "filled": 40
+    }
+   }
+  },
+  "signs": {
+   "file": "data/signs.geojson",
+   "features": 29150,
+   "about": "Street signs from the City's 2021 inventory: MUTCD code, group (regulatory, parking, street name, warning...), post, condition, posted speed.",
+   "fields": {
+    "mutcd": {
+     "about": "",
+     "filled": 29150
+    },
+    "post_type": {
+     "about": "",
+     "filled": 29150
+    },
+    "condition": {
+     "about": "Excellent, Good, Fair, Poor, Dead, NewPlant",
+     "filled": 29150
+    },
+    "asset_id": {
+     "about": "the City's asset ID",
+     "filled": 29150
+    },
+    "street": {
+     "about": "",
+     "filled": 29150
+    },
+    "group": {
+     "about": "",
+     "filled": 29150
+    },
+    "flashers": {
+     "about": "",
+     "filled": 59
+    },
+    "speed_limit": {
+     "about": "",
+     "filled": 686
+    }
+   }
+  },
+  "street_surfaces": {
+   "file": "data/street_surfaces.geojson",
+   "features": 42235,
+   "about": "Paved and unpaved surfaces as polygons: roads, driveways, parking, sidewalks, medians, alleys (City of Richmond, 2023).",
+   "fields": {
+    "kind": {
+     "about": "",
+     "filled": 42235
+    },
+    "paved": {
+     "about": "",
+     "filled": 42235
+    }
+   }
+  },
+  "trails": {
+   "file": "data/trails.geojson",
+   "features": 102,
+   "about": "Trails, existing and planned, from the City's trails plan.",
+   "fields": {
+    "phase": {
+     "about": "",
+     "filled": 102
+    },
+    "name": {
+     "about": "",
+     "filled": 99
+    },
+    "type": {
+     "about": "Streetlight, Pedestrian, Alley, Floodlight...",
+     "filled": 102
+    },
+    "riverside": {
+     "about": "",
+     "filled": 102
+    },
+    "status": {
+     "about": "status (Existing, New, Active...)",
+     "filled": 102
+    },
+    "description": {
+     "about": "",
+     "filled": 1
+    }
+   }
+  },
+  "trash_cans": {
+   "file": "data/trash_cans.geojson",
+   "features": 746,
+   "about": "Public trash cans, and whether they're at a GRTC stop (City of Richmond).",
+   "fields": {
+    "color": {
+     "about": "",
+     "filled": 682
+    },
+    "at_bus_stop": {
+     "about": "",
+     "filled": 615
+    },
+    "bus_stop": {
+     "about": "",
+     "filled": 3
+    },
+    "type": {
+     "about": "Streetlight, Pedestrian, Alley, Floodlight...",
+     "filled": 521
+    },
+    "park": {
+     "about": "",
+     "filled": 1
+    }
+   }
+  },
+  "zoning": {
+   "file": "data/zoning.geojson",
+   "features": 336,
+   "about": "Zoning districts (City of Richmond).",
+   "fields": {
+    "zone": {
+     "about": "",
+     "filled": 336
+    },
+    "conditional": {
+     "about": "",
+     "filled": 336
+    },
+    "adoption_date": {
+     "about": "",
+     "filled": 334
+    },
+    "ordinance": {
+     "about": "",
+     "filled": 213
+    },
+    "comment": {
+     "about": "",
+     "filled": 72
+    }
+   }
   }
  },
  "updated": "2026-12-16"
