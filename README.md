@@ -22,9 +22,10 @@ Bounding box: west -77.4930, south 37.5200, east -77.4060, north 37.5600.
 | `data/areas.geojson` | 1,235 | Water, parks, cemeteries, parking lots and other land areas, with holes (Belle Isle is dry). | OpenStreetMap |
 | `data/rail.geojson` | 136 | Railway lines, bridges and trestles marked. | OpenStreetMap |
 | `data/places.geojson` | 731 | Businesses mapped as points: bars, restaurants, cafes, venues, corner stores, shops. | OpenStreetMap |
-| `data/trees.geojson` | 27,062 | Street trees: species (241 of them, by botanical name), trunk diameter in inches, and where each is planted. | City of Richmond tree inventory |
-| `data/streetlights.geojson` | 24,272 | Streetlights: fixture style (Cobrahead, Granville, Hanover, Sentry...), use, and lamp type (HPS, LED, metal halide). | City of Richmond |
-| `data/utility_poles.geojson` | 11,395 | Utility poles, with height in feet where surveyed. | City of Richmond pole survey |
+| `data/trees.geojson` | 27,796 | Street trees, each with its **height in meters, measured from the 2025 lidar** (25,731 of them; 4,960 young trees' heights marked low-confidence), its species and cultivar, trunk diameter and count, condition, overhead wires, address, neighborhood and districts; and for most, where it's planted and the space's width, the maintenance it needs, sidewalk damage, clearance, and the City's risk assessment (probability of failure, defect, impact, rating) with inventory and inspection dates. | City of Richmond tree inventory and lidar |
+| `data/planting_sites.geojson` | 12,761 | Vacant planting sites (small, medium, large, plantable) and stumps: where a street tree could go. | City of Richmond tree inventory |
+| `data/streetlights.geojson` | 27,464 | Every streetlight record: type, fixture (Cobrahead, Hanover, Granville, Shoebox...), lamp (HPS, LED, metal halide), wattage, power system and owner; and where its source keeps them, lamp number, install date, status, manufacturer and model, shielding, light spread. The City's layer merges several surveys, so a light can appear twice a meter or two apart. | City of Richmond |
+| `data/utility_poles.geojson` | 11,395 | Wood utility poles, with height in feet where surveyed. The City has since stopped publishing its pole survey; this is the copy taken on 2026-12-10. | City of Richmond pole survey |
 | `data/crosswalks.geojson` | 2,207 | Crosswalks and their markings. | City of Richmond; OpenStreetMap where the City has none |
 | `data/traffic_signals.geojson` | 700 | Traffic signals. | OpenStreetMap |
 | `data/stop_signs.geojson` | 485 | Stop signs. | OpenStreetMap |
@@ -36,6 +37,14 @@ Bounding box: west -77.4930, south 37.5200, east -77.4060, north 37.5600.
 
 A few things to know:
 
+- Tree heights are from lidar flown in February, with the leaves off. A big tree's bare crown still returns plenty of
+  points; a young or small one's may not, so it has no height. The height is the crown's 98th-percentile return less the
+  ground's median, within 2.5 to 5 m of the trunk (more for a bigger trunk). A street light or pole right beside a small
+  tree can stand in for it: `lidar_points` and the trunk's size are there to judge by. A tree with a trunk under 6 inches
+  measured over 8 m is marked `height_confidence: low`, as it's most likely a neighbor's crown overhead. For the rest,
+  heights track trunk size the way they should: a median 7.6 m under a 4-inch trunk to 21.9 m over 32 inches, the old
+  willow oaks at 21 m and white oaks at 24.
+
 - The land-use codes come from the City's parcels database, matched to the parcel under each footprint's middle: single
   family or duplex, multi-family, commercial or mixed use, office or government, industrial, institutional.
 - A building's height is its roof's height above the ground, not above sea level. Add the ground from `elevation.tif`
@@ -46,6 +55,21 @@ A few things to know:
 - Coordinates are rounded to seven decimal places, about a centimeter. The data underneath is good to about a meter.
 - This is a snapshot: OpenStreetMap baked on 2026-12-10, the lidar flown in February 2025, the City's layers as of
   December 2026.
+
+## How it's built
+
+The City's layers and the tree heights are built by the scripts here, so anyone can refresh them:
+
+```sh
+npm install                      # the lidar reader (copc)
+node scripts/city.mjs            # the City's trees, planting sites and streetlights, full records (downloads cached in .cache/)
+node scripts/tree-heights.mjs    # each tree's height from the 2025 lidar (reads a few GB by range requests; behind a proxy, NODE_USE_ENV_PROXY=1)
+node scripts/manifest.mjs        # data/manifest.json brought up to date
+```
+
+The OpenStreetMap layers, the building heights and the ground were exported from CaRVA's map bake; their scripts will
+move here too. Until then, a mistake in a street or a building is best fixed in OpenStreetMap itself, where it helps
+everyone, and it'll come through on the next export.
 
 ## License and credit
 

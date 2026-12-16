@@ -1,0 +1,8 @@
+{
+  "name": "rva-map-data",
+  "private": true,
+  "type": "module",
+  "description": "Build scripts for the Richmond map data: node scripts/city.mjs, then node scripts/tree-heights.mjs",
+  "scripts": { "city": "node scripts/city.mjs", "tree-heights": "node scripts/tree-heights.mjs" },
+  "dependencies": { "copc": "^0.0.8" }
+}

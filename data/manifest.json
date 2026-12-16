@@ -14,16 +14,46 @@
    "features": 9518,
    "about": "Streets, alleys, paths and highways (OpenStreetMap). Width is estimated from the road's class and lanes, not measured.",
    "fields": {
-    "name": "street name",
-    "class": "OpenStreetMap highway class",
-    "width_m": "estimated carriageway width, meters",
-    "oneway": "forward, backward (against the line's direction) or no",
-    "bridge": "on a bridge",
-    "layer": "OpenStreetMap layer",
-    "surface": "surface where tagged (gravel, sett, brick...)",
-    "bike_lane": "painted bike lane: right, left or both sides",
-    "lanes": "lanes, where tagged",
-    "bus_lane": "a bus lane"
+    "name": {
+     "about": "street name",
+     "filled": 3065
+    },
+    "class": {
+     "about": "OpenStreetMap highway class",
+     "filled": 9518
+    },
+    "width_m": {
+     "about": "estimated carriageway width, meters",
+     "filled": 9518
+    },
+    "oneway": {
+     "about": "forward, backward (against the line's direction) or no",
+     "filled": 9518
+    },
+    "bridge": {
+     "about": "on a bridge",
+     "filled": 9518
+    },
+    "layer": {
+     "about": "OpenStreetMap layer",
+     "filled": 9518
+    },
+    "bike_lane": {
+     "about": "painted bike lane: right, left or both sides",
+     "filled": 307
+    },
+    "lanes": {
+     "about": "lanes, where tagged",
+     "filled": 1475
+    },
+    "surface": {
+     "about": "surface where tagged (gravel, sett, brick...)",
+     "filled": 937
+    },
+    "bus_lane": {
+     "about": "a bus lane",
+     "filled": 6
+    }
    }
   },
   "buildings": {
@@ -31,12 +61,30 @@
    "features": 25344,
    "about": "Building footprints (OpenStreetMap) with heights measured from the City of Richmond's 2025 lidar where the footprint had enough returns, and the land use of the City parcel under each.",
    "fields": {
-    "height_m": "roof height above the ground, meters",
-    "height_source": "lidar 2025, or OpenStreetMap's height/levels or an estimate by kind",
-    "kind": "OpenStreetMap building kind, simplified",
-    "name": "name, where mapped",
-    "material": "wall material, where tagged",
-    "land_use": "the City parcel's land use under the footprint's middle"
+    "height_m": {
+     "about": "roof height above the ground, meters",
+     "filled": 25344
+    },
+    "height_source": {
+     "about": "lidar 2025, or OpenStreetMap's height/levels or an estimate by kind",
+     "filled": 25344
+    },
+    "kind": {
+     "about": "OpenStreetMap building kind, simplified",
+     "filled": 25344
+    },
+    "name": {
+     "about": "name, where mapped",
+     "filled": 1154
+    },
+    "land_use": {
+     "about": "the City parcel's land use under the footprint's middle",
+     "filled": 24486
+    },
+    "material": {
+     "about": "wall material, where tagged",
+     "filled": 499
+    }
    }
   },
   "areas": {
@@ -44,9 +92,18 @@
    "features": 1235,
    "about": "Water, parks, cemeteries, lots and other land areas (OpenStreetMap).",
    "fields": {
-    "kind": "water, park, cemetery, lot, grass...",
-    "name": "name, where mapped",
-    "width_m": "for a waterline: its width"
+    "kind": {
+     "about": "water, park, cemetery, lot, grass...",
+     "filled": 1235
+    },
+    "width_m": {
+     "about": "for a waterline: its width",
+     "filled": 36
+    },
+    "name": {
+     "about": "name, where mapped",
+     "filled": 20
+    }
    }
   },
   "rail": {
@@ -54,7 +111,10 @@
    "features": 136,
    "about": "Railway lines (OpenStreetMap).",
    "fields": {
-    "bridge": "on a bridge or trestle"
+    "bridge": {
+     "about": "on a bridge or trestle",
+     "filled": 136
+    }
    }
   },
   "places": {
@@ -62,28 +122,240 @@
    "features": 731,
    "about": "Businesses mapped as points (OpenStreetMap): bars, restaurants, cafes, venues, corner stores, shops.",
    "fields": {
-    "name": "name",
-    "kind": "bar, food, cafe, show, corner or shop"
+    "name": {
+     "about": "name",
+     "filled": 731
+    },
+    "kind": {
+     "about": "bar, food, cafe, show, corner or shop",
+     "filled": 731
+    }
    }
   },
   "trees": {
    "file": "data/trees.geojson",
-   "features": 27062,
-   "about": "Street trees: the City of Richmond's inventory, its species and trunk size.",
+   "features": 27796,
+   "about": "Street trees: the City of Richmond's live tree inventory, with the extra fields its older full inventory has for the same tree, and each tree's height measured from the City's 2025 lidar.",
    "fields": {
-    "species": "botanical name",
-    "trunk_in": "trunk diameter at breast height, inches",
-    "planted_in": "where it's planted (tree lawn, well, median...)"
+    "tree_id": {
+     "about": "the City's tree ID",
+     "filled": 27693
+    },
+    "species": {
+     "about": "botanical name",
+     "filled": 27714
+    },
+    "trunk_in": {
+     "about": "trunk diameter at breast height, inches",
+     "filled": 26917
+    },
+    "trunks": {
+     "about": "number of trunks",
+     "filled": 26452
+    },
+    "condition": {
+     "about": "Excellent, Good, Fair, Poor, Dead, NewPlant",
+     "filled": 27796
+    },
+    "utilities_overhead": {
+     "about": "wires overhead",
+     "filled": 27491
+    },
+    "address": {
+     "about": "the address it's in front of",
+     "filled": 27694
+    },
+    "neighborhood": {
+     "about": "the City's neighborhood",
+     "filled": 27684
+    },
+    "planning_district": {
+     "about": "planning district",
+     "filled": 27684
+    },
+    "council_district": {
+     "about": "council district",
+     "filled": 27684
+    },
+    "grow_space": {
+     "about": "where it's planted (tree lawn, well, median...)",
+     "filled": 25595
+    },
+    "grow_space_ft": {
+     "about": "the planting space's width, feet",
+     "filled": 25595
+    },
+    "location_type": {
+     "about": "street, park or other public space",
+     "filled": 25595
+    },
+    "side": {
+     "about": "front, side or rear of the address, or median",
+     "filled": 25595
+    },
+    "maintenance": {
+     "about": "maintenance the inventory called for",
+     "filled": 24950
+    },
+    "hardscape_damage": {
+     "about": "its roots have damaged the sidewalk or curb",
+     "filled": 25595
+    },
+    "clearance_needed": {
+     "about": "what it needs pruning clear of",
+     "filled": 25595
+    },
+    "fail_probability": {
+     "about": "the risk assessment's probability of failure",
+     "filled": 25258
+    },
+    "defect": {
+     "about": "the size of the part likely to fail",
+     "filled": 25246
+    },
+    "impact": {
+     "about": "how often the area under it is used",
+     "filled": 25368
+    },
+    "risk_rating": {
+     "about": "the risk assessment's rating",
+     "filled": 25384
+    },
+    "inventoried": {
+     "about": "date inventoried",
+     "filled": 25595
+    },
+    "inspected": {
+     "about": "date inspected",
+     "filled": 25595
+    },
+    "height_m": {
+     "about": "height above the ground, meters, measured from the 2025 lidar (leaf-off)",
+     "filled": 25731
+    },
+    "height_source": {
+     "about": "where the height comes from",
+     "filled": 25731
+    },
+    "lidar_points": {
+     "about": "lidar returns in its crown that the height is from",
+     "filled": 25731
+    },
+    "height_confidence": {
+     "about": "low: a young tree (trunk under 6 in) measured over 8 m, most likely a neighbor's crown or a structure over it",
+     "filled": 4960
+    },
+    "observed": {
+     "about": "problems observed",
+     "filled": 7667
+    },
+    "cultivar": {
+     "about": "cultivar, where recorded",
+     "filled": 344
+    }
    }
   },
   "streetlights": {
    "file": "data/streetlights.geojson",
-   "features": 24272,
-   "about": "Streetlights: the City of Richmond's inventory.",
+   "features": 27464,
+   "about": "Streetlights: every record of the City's streetlight layer (its GPS survey, Dominion's and DPU's records, the LED program), each with the fields its source keeps.",
    "fields": {
-    "fixture": "fixture style (Cobrahead, Granville, Hanover...)",
-    "use": "street, alley, pedestrian...",
-    "lamp": "the lamp's source: HPS, LED, metal halide..."
+    "lamp_number": {
+     "about": "the lamp's number",
+     "filled": 26879
+    },
+    "type": {
+     "about": "Streetlight, Pedestrian, Alley, Floodlight...",
+     "filled": 27391
+    },
+    "fixture": {
+     "about": "fixture style (Cobrahead, Granville, Hanover...)",
+     "filled": 20582
+    },
+    "lamp": {
+     "about": "the lamp's source: HPS, LED, metal halide...",
+     "filled": 27366
+    },
+    "watts": {
+     "about": "lamp wattage",
+     "filled": 27272
+    },
+    "system": {
+     "about": "the power system (DPU Electric, Dominion Metered...)",
+     "filled": 27335
+    },
+    "status": {
+     "about": "status (Existing, New, Active...)",
+     "filled": 27395
+    },
+    "council_district": {
+     "about": "council district",
+     "filled": 6825
+    },
+    "style": {
+     "about": "style",
+     "filled": 69
+    },
+    "lumens": {
+     "about": "light output, lumens",
+     "filled": 69
+    },
+    "pole_material": {
+     "about": "pole material",
+     "filled": 69
+    },
+    "on_bridge": {
+     "about": "on a bridge",
+     "filled": 69
+    },
+    "owner": {
+     "about": "owner",
+     "filled": 14475
+    },
+    "color_temp": {
+     "about": "color temperature",
+     "filled": 3
+    },
+    "base_color": {
+     "about": "pole base color",
+     "filled": 3
+    },
+    "asset_id": {
+     "about": "the City's asset ID",
+     "filled": 14437
+    },
+    "manufacturer": {
+     "about": "the fixture's maker",
+     "filled": 9420
+    },
+    "model": {
+     "about": "the fixture's model",
+     "filled": 5765
+    },
+    "installed": {
+     "about": "date installed",
+     "filled": 7642
+    },
+    "shaded": {
+     "about": "shielded",
+     "filled": 14434
+    },
+    "spread": {
+     "about": "light distribution type",
+     "filled": 14408
+    },
+    "voltage": {
+     "about": "voltage",
+     "filled": 3001
+    },
+    "serviced_by": {
+     "about": "who services it",
+     "filled": 9527
+    },
+    "installed_by": {
+     "about": "who installed it",
+     "filled": 9451
+    }
    }
   },
   "utility_poles": {
@@ -91,7 +363,10 @@
    "features": 11395,
    "about": "Utility poles: the City of Richmond's pole survey.",
    "fields": {
-    "height_ft": "pole height, feet, where surveyed"
+    "height_ft": {
+     "about": "pole height, feet, where surveyed",
+     "filled": 11395
+    }
    }
   },
   "crosswalks": {
@@ -99,7 +374,10 @@
    "features": 2207,
    "about": "Crosswalks: the City of Richmond's, and OpenStreetMap's where the City has none.",
    "fields": {
-    "kind": "the crosswalk's marking (standard, ladder, paver...)"
+    "kind": {
+     "about": "the crosswalk's marking (standard, ladder, paver...)",
+     "filled": 2207
+    }
    }
   },
   "traffic_signals": {
@@ -131,8 +409,14 @@
    "features": 189,
    "about": "Walls and fences (OpenStreetMap).",
    "fields": {
-    "kind": "wall, fence, retaining wall...",
-    "height_m": "height, where tagged"
+    "kind": {
+     "about": "wall, fence, retaining wall...",
+     "filled": 189
+    },
+    "height_m": {
+     "about": "height, where tagged",
+     "filled": 18
+    }
    }
   },
   "neighborhoods": {
@@ -140,7 +424,10 @@
    "features": 61,
    "about": "Neighborhood boundaries: the City of Richmond's.",
    "fields": {
-    "name": "neighborhood"
+    "name": {
+     "about": "neighborhood",
+     "filled": 61
+    }
    }
   },
   "elevation": {
@@ -157,6 +444,114 @@
    },
    "min_m": 0.2,
    "max_m": 79.9
+  },
+  "planting_sites": {
+   "file": "data/planting_sites.geojson",
+   "features": 12761,
+   "about": "Vacant planting sites and stumps in the City's tree inventory: where a street tree could go.",
+   "fields": {
+    "tree_id": {
+     "about": "the City's tree ID",
+     "filled": 12728
+    },
+    "species": {
+     "about": "botanical name",
+     "filled": 12745
+    },
+    "trunks": {
+     "about": "number of trunks",
+     "filled": 1417
+    },
+    "condition": {
+     "about": "Excellent, Good, Fair, Poor, Dead, NewPlant",
+     "filled": 12761
+    },
+    "utilities_overhead": {
+     "about": "wires overhead",
+     "filled": 12690
+    },
+    "address": {
+     "about": "the address it's in front of",
+     "filled": 12730
+    },
+    "neighborhood": {
+     "about": "the City's neighborhood",
+     "filled": 12710
+    },
+    "planning_district": {
+     "about": "planning district",
+     "filled": 12710
+    },
+    "council_district": {
+     "about": "council district",
+     "filled": 12710
+    },
+    "grow_space": {
+     "about": "where it's planted (tree lawn, well, median...)",
+     "filled": 1397
+    },
+    "grow_space_ft": {
+     "about": "the planting space's width, feet",
+     "filled": 1397
+    },
+    "location_type": {
+     "about": "street, park or other public space",
+     "filled": 1397
+    },
+    "side": {
+     "about": "front, side or rear of the address, or median",
+     "filled": 1397
+    },
+    "maintenance": {
+     "about": "maintenance the inventory called for",
+     "filled": 1342
+    },
+    "hardscape_damage": {
+     "about": "its roots have damaged the sidewalk or curb",
+     "filled": 1397
+    },
+    "clearance_needed": {
+     "about": "what it needs pruning clear of",
+     "filled": 1397
+    },
+    "observed": {
+     "about": "problems observed",
+     "filled": 596
+    },
+    "impact": {
+     "about": "how often the area under it is used",
+     "filled": 1383
+    },
+    "risk_rating": {
+     "about": "the risk assessment's rating",
+     "filled": 1385
+    },
+    "inventoried": {
+     "about": "date inventoried",
+     "filled": 1397
+    },
+    "inspected": {
+     "about": "date inspected",
+     "filled": 1397
+    },
+    "trunk_in": {
+     "about": "trunk diameter at breast height, inches",
+     "filled": 1180
+    },
+    "fail_probability": {
+     "about": "the risk assessment's probability of failure",
+     "filled": 1375
+    },
+    "defect": {
+     "about": "the size of the part likely to fail",
+     "filled": 1374
+    },
+    "cultivar": {
+     "about": "cultivar, where recorded",
+     "filled": 6
+    }
+   }
   }
- }
+ },
+ "updated": "2026-12-16"
 }
