@@ -1,0 +1,162 @@
+{
+ "name": "Richmond, Virginia: streets, buildings, trees, lights and ground",
+ "baked": "2026-12-10",
+ "exported": "2026-12-16",
+ "bbox": [
+  -77.493,
+  37.52,
+  -77.406,
+  37.56
+ ],
+ "layers": {
+  "streets": {
+   "file": "data/streets.geojson",
+   "features": 9518,
+   "about": "Streets, alleys, paths and highways (OpenStreetMap). Width is estimated from the road's class and lanes, not measured.",
+   "fields": {
+    "name": "street name",
+    "class": "OpenStreetMap highway class",
+    "width_m": "estimated carriageway width, meters",
+    "oneway": "forward, backward (against the line's direction) or no",
+    "bridge": "on a bridge",
+    "layer": "OpenStreetMap layer",
+    "surface": "surface where tagged (gravel, sett, brick...)",
+    "bike_lane": "painted bike lane: right, left or both sides",
+    "lanes": "lanes, where tagged",
+    "bus_lane": "a bus lane"
+   }
+  },
+  "buildings": {
+   "file": "data/buildings.geojson",
+   "features": 25344,
+   "about": "Building footprints (OpenStreetMap) with heights measured from the City of Richmond's 2025 lidar where the footprint had enough returns, and the land use of the City parcel under each.",
+   "fields": {
+    "height_m": "roof height above the ground, meters",
+    "height_source": "lidar 2025, or OpenStreetMap's height/levels or an estimate by kind",
+    "kind": "OpenStreetMap building kind, simplified",
+    "name": "name, where mapped",
+    "material": "wall material, where tagged",
+    "land_use": "the City parcel's land use under the footprint's middle"
+   }
+  },
+  "areas": {
+   "file": "data/areas.geojson",
+   "features": 1235,
+   "about": "Water, parks, cemeteries, lots and other land areas (OpenStreetMap).",
+   "fields": {
+    "kind": "water, park, cemetery, lot, grass...",
+    "name": "name, where mapped",
+    "width_m": "for a waterline: its width"
+   }
+  },
+  "rail": {
+   "file": "data/rail.geojson",
+   "features": 136,
+   "about": "Railway lines (OpenStreetMap).",
+   "fields": {
+    "bridge": "on a bridge or trestle"
+   }
+  },
+  "places": {
+   "file": "data/places.geojson",
+   "features": 731,
+   "about": "Businesses mapped as points (OpenStreetMap): bars, restaurants, cafes, venues, corner stores, shops.",
+   "fields": {
+    "name": "name",
+    "kind": "bar, food, cafe, show, corner or shop"
+   }
+  },
+  "trees": {
+   "file": "data/trees.geojson",
+   "features": 27062,
+   "about": "Street trees: the City of Richmond's inventory, its species and trunk size.",
+   "fields": {
+    "species": "botanical name",
+    "trunk_in": "trunk diameter at breast height, inches",
+    "planted_in": "where it's planted (tree lawn, well, median...)"
+   }
+  },
+  "streetlights": {
+   "file": "data/streetlights.geojson",
+   "features": 24272,
+   "about": "Streetlights: the City of Richmond's inventory.",
+   "fields": {
+    "fixture": "fixture style (Cobrahead, Granville, Hanover...)",
+    "use": "street, alley, pedestrian...",
+    "lamp": "the lamp's source: HPS, LED, metal halide..."
+   }
+  },
+  "utility_poles": {
+   "file": "data/utility_poles.geojson",
+   "features": 11395,
+   "about": "Utility poles: the City of Richmond's pole survey.",
+   "fields": {
+    "height_ft": "pole height, feet, where surveyed"
+   }
+  },
+  "crosswalks": {
+   "file": "data/crosswalks.geojson",
+   "features": 2207,
+   "about": "Crosswalks: the City of Richmond's, and OpenStreetMap's where the City has none.",
+   "fields": {
+    "kind": "the crosswalk's marking (standard, ladder, paver...)"
+   }
+  },
+  "traffic_signals": {
+   "file": "data/traffic_signals.geojson",
+   "features": 700,
+   "about": "Traffic signals (OpenStreetMap).",
+   "fields": {}
+  },
+  "stop_signs": {
+   "file": "data/stop_signs.geojson",
+   "features": 485,
+   "about": "Stop signs (OpenStreetMap).",
+   "fields": {}
+  },
+  "bus_stops": {
+   "file": "data/bus_stops.geojson",
+   "features": 267,
+   "about": "GRTC bus stops (OpenStreetMap).",
+   "fields": {}
+  },
+  "pulse_stations": {
+   "file": "data/pulse_stations.geojson",
+   "features": 18,
+   "about": "GRTC Pulse rapid-transit stations (OpenStreetMap).",
+   "fields": {}
+  },
+  "walls_and_fences": {
+   "file": "data/walls_and_fences.geojson",
+   "features": 189,
+   "about": "Walls and fences (OpenStreetMap).",
+   "fields": {
+    "kind": "wall, fence, retaining wall...",
+    "height_m": "height, where tagged"
+   }
+  },
+  "neighborhoods": {
+   "file": "data/neighborhoods.geojson",
+   "features": 61,
+   "about": "Neighborhood boundaries: the City of Richmond's.",
+   "fields": {
+    "name": "neighborhood"
+   }
+  },
+  "elevation": {
+   "file": "data/elevation.tif",
+   "about": "The ground's height, meters above sea level (USGS 3DEP, 2 m lidar, sampled every 5 m): a GeoTIFF in WGS 84, 32-bit floats, the heights at the grid's points.",
+   "grid": {
+    "columns": 1538,
+    "rows": 888,
+    "west": -77.4930005,
+    "north": 37.5600004,
+    "step_lon": 0.00005657502365232014,
+    "step_lat": 0.00004505001069262004,
+    "step_m": 5
+   },
+   "min_m": 0.2,
+   "max_m": 79.9
+  }
+ }
+}
