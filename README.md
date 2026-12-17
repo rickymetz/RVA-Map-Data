@@ -5,7 +5,9 @@ through the Fan, VCU, downtown and Shockoe to Church Hill, and south over the Ja
 It was put together for CaRVA, a game of tag in cars through these streets, and it's shared here in standard formats so
 anyone can use it.
 
-![The layers drawn together: the ground's height, the river, the buildings, the streets and the street trees](preview.jpg)
+![The layers drawn together: the ground shaded by its height, the river and parks, FEMA's flood zones, the paved surfaces and brick sidewalks, 1 m contours, the City's footprints colored by their lidar height, and the street trees sized by theirs](preview.jpg)
+
+The picture is drawn from the layers by `node scripts/preview.mjs`.
 
 Everything is in WGS 84 longitude and latitude (EPSG:4326). The vector layers are GeoJSON, the ground is a GeoTIFF, and
 `data/manifest.json` lists every layer with its count and fields. They open in QGIS, Mapbox, Leaflet, deck.gl,
